@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="bn" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GROVIX Creative Growth Agency — Video Production & Business Growth | Pabna</title>
+    <meta
+      name="description"
+      content="Premier Video Production & Business Growth Agency based in Pabna Sadar, Bangladesh — engineering customer trust, brand authority, and measurable growth."
+    />
+    <meta
+      property="og:title"
+      content="GROVIX Creative Growth Agency — Video Production & Business Growth"
+    />
+    <meta
+      property="og:description"
+      content="Premier Video Production & Business Growth Agency based in Pabna Sadar, Bangladesh — engineering customer trust, brand authority, and measurable growth."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('grovix-theme');
+          var theme = savedTheme === 'light' || savedTheme === 'dark' ? savedTheme : 'dark';
+          var root = document.documentElement;
+          if (theme === 'dark') {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+          var savedLang = localStorage.getItem('grovix-lang');
+          if (savedLang === 'en' || savedLang === 'bn') {
+            root.lang = savedLang;
+            root.setAttribute('data-lang', savedLang);
+          } else {
+            root.lang = 'bn';
+            root.setAttribute('data-lang', 'bn');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+          document.documentElement.setAttribute('data-lang', 'bn');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8F7F4] text-[#11151E] dark:bg-[#0B0E14] dark:text-[#F4F6FA] antialiased selection:bg-[#D4AF37]/30 selection:text-[#11151E] dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
